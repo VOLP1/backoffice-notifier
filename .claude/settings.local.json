@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(curl -s -X GET \"https://evolution.blackgroup-bia.shop/group/fetchAllGroups/Gloria4\" -H \"apikey: 2558FBF712E2-4A0C-8174-FBA7564FD0EB\")",
+      "Bash(curl -s -X GET \"https://evolution.blackgroup-bia.shop/group/fetchAllGroups/Gloria4?getParticipants=false\" -H \"apikey: 2558FBF712E2-4A0C-8174-FBA7564FD0EB\")",
+      "WebFetch(domain:forms.gle)",
+      "WebFetch(domain:docs.google.com)",
+      "Bash(curl -s -X POST \"https://evolution.blackgroup-bia.shop/message/sendText/Gloria4\" -H \"Content-Type: application/json\" -H \"apikey: 2558FBF712E2-4A0C-8174-FBA7564FD0EB\" -d '{:*)"
+    ]
+  }
+}
